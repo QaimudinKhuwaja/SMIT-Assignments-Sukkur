@@ -1,0 +1,110 @@
+/* General page style */
+body {
+  background-color: #e6f0ff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+/* Card design */
+.card {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  padding: 30px 40px;
+  width: 340px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect for the card */
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* Profile image */
+.profile-pic {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid #0078ff;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+/* Name styling */
+.name {
+  font-size: 1.5rem;
+  color: #003366;
+  margin-bottom: 5px;
+}
+
+/* Role / Expertise */
+.role {
+  font-size: 0.95rem;
+  color: #0078ff;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+/* Skills section */
+.skills {
+  margin-bottom: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Each skill text */
+.texts {
+  display: inline-block;
+  background-color: #e0efff;
+  color: #003366;
+  padding: 6px 12px;
+  margin: 4px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+
+  /* Continuous rotation animation */
+  animation: rotateSkill 4s linear infinite;
+}
+
+/* Rotation animation */
+@keyframes rotateSkill {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Hover effect */
+.texts:hover {
+  background-color: #0078ff;
+  color: white;
+  transform: scale(1.1) rotate(360deg);
+}
+
+/* Hire Me button */
+.btn {
+  background-color: #0078ff;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Button hover effect */
+.btn:hover {
+  background-color: #005fcc;
+  transform: scale(1.05);
+}

@@ -1,0 +1,90 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Style */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f7fc;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header Section */
+.header {
+  background-color: #002b5b;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.header h1 {
+  font-size: 2.2rem;
+  letter-spacing: 1px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: #cce0ff;
+  margin-top: 8px;
+}
+
+/* Main Container */
+.container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  max-width: 1000px;
+  margin: 60px auto;
+  background-color: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* Image Section */
+.image-section {
+  flex: 1 1 350px;
+  text-align: center;
+  background-color: #f0f6ff;
+  padding: 30px;
+}
+
+.image-section img {
+  width: 280px;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 10px;
+  border: 3px solid #007bff;
+}
+
+/* Content Section */
+.content-section {
+  flex: 2 1 500px;
+  padding: 40px 50px;
+}
+
+.content-section h2 {
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.content-section p {
+  color: #444;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #002b5b;
+  color: #cce0ff;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}

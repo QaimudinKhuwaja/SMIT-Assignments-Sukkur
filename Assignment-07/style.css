@@ -1,0 +1,89 @@
+/* General body styling */
+body {
+  display: flex;
+  background-color: #f8f9fa;
+  color: #2c3e50;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+}
+
+/* Grid container */
+.container {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "A1 Aside"
+    "A2 Aside"
+    "A3 Aside"
+    "A4 Aside"
+    "A5 Aside"
+    "A6 Aside"
+    "Footer Footer";
+  gap: 10px;
+  width: 90%;
+  max-width: 1000px;
+  text-align: center;
+}
+
+/* General styling for all divs */
+.container > div {
+  border-radius: 10px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container > div:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* Header styling */
+.header {
+  grid-area: header;
+  background: linear-gradient(135deg, #007bff, #00bcd4);
+  color: white;
+  font-size: 1.5rem;
+  padding: 15px 0;
+  font-weight: 600;
+}
+
+/* Article sections */
+.A1,
+.A2,
+.A3,
+.A4,
+.A5,
+.A6 {
+  padding: 20px;
+  font-weight: 500;
+}
+
+.A1 { background-color: #d1e8ff; }
+.A2 { background-color: #d0f0f3; }
+.A3 { background-color: #d8f5dc; }
+.A4 { background-color: #fff1c9; }
+.A5 { background-color: #ffe4e1; }
+.A6 { background-color: #f2e8ff; }
+
+/* Sidebar (Aside) */
+.Aside {
+  grid-area: Aside;
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  color: white;
+  padding: 20px;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* Footer styling */
+.Footer {
+  grid-area: Footer;
+  background-color: #212529;
+  color: white;
+  padding: 15px 0;
+  font-size: 1rem;
+  letter-spacing: 1px;
+}
